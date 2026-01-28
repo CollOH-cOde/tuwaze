@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* Tailwind v4 uses CSS-first config. */
+@source "../index.html";
+@source "./**/*.{ts,tsx}";
+
+:root {
+  --tuwaze-bg: 248 250 252; /* slate-50 */
+  --tuwaze-fg: 15 23 42; /* slate-900 */
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  color: rgb(var(--tuwaze-fg));
+  background: rgb(var(--tuwaze-bg));
+}
+
+@layer base {
+  :focus-visible {
+    outline: 3px solid rgb(59 130 246); /* blue-500 */
+    outline-offset: 2px;
+  }
+}
